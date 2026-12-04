@@ -8,22 +8,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<script src="/script.js"></script>
 <div class="site">
 
-<header class="header">
-  <div class="header-inner">
-    <a class="brand" href="#top"><img src="assets/logo.png" alt="" /><span>Monocle<small>NETWORK</small></span></a>
-    <nav>
-      <a href="#values">Values</a>
-      <a href="#difference">Why Monocle</a>
-      <a href="#reserves">Reserves</a>
-      <a href="#involved">Get involved</a>
-      <a href="#involved">Wiki</a>
-      <a href="#involved">Support</a>
-    </nav>
-    <div class="header-tools"><button id="theme" aria-label="Toggle dark mode">☼</button><span class="moon">◐</span></div>
-  </div>
-</header>
+<div id="site-header"></div>
 
 <main id="top">
 
@@ -32,7 +20,7 @@
     <h1>Privacy meets<br>transparency</h1>
     <p class="lead">Buy and sell Monero for fiat, Bitcoin, and other cryptocurrencies, while keeping custody of your own data.</p>
     <p>Your personal information is stored exclusively on your own disk. Even if Monocle Network infrastructure is attacked, there is no personal data there to steal.</p>
-    <div class="buttons"><a href="#values">Find out more</a><a class="orange" href="#involved">Get involved</a></div>
+    <div class="buttons"><a href="/about/">Find out more</a><a class="orange" href="/get-involved/">Get involved</a></div>
   </div>
   <img class="hero-image" src="assets/hero-laptop.png" alt="Monocle Network shown on a laptop">
 </section>
@@ -88,9 +76,9 @@
   <p class="reserve-intro"><strong>33%</strong> of network fees go to community reserves.</p>
   <div class="reserve-line"></div>
   <div class="reserve-grid">
-    <article><h3>Peer Security<br>Reserve</h3><p>In the event of software or protocol vulnerabilities leading to loss of funds, this reserve will help reimburse affected peers.</p><a href="#involved">read more →</a></article>
-    <article><h3>Network Development<br>Grant</h3><p>This grant will support continued development through bounties and audits.</p><a href="#involved">read more →</a></article>
-    <article><h3>Open Source Sustainability Grant</h3><p>This grant will advance open-source projects that benefit Monocle and the Monero community.</p><a href="#involved">read more →</a></article>
+    <article><h3>Peer Security<br>Reserve</h3><p>In the event of software or protocol vulnerabilities leading to loss of funds, this reserve will help reimburse affected peers.</p><a href="/peer-security-reserve/">read more →</a></article>
+    <article><h3>Network Development<br>Grant</h3><p>This grant will support continued development through bounties and audits.</p><a href="/haveno-network-development-grant/">read more →</a></article>
+    <article><h3>Open Source Sustainability Grant</h3><p>This grant will advance open-source projects that benefit Monocle and the Monero community.</p><a href="/open-source-sustainability-grant/">read more →</a></article>
   </div>
 </section>
 
@@ -101,24 +89,15 @@
       <h2>GET INVOLVED!</h2>
       <h3>Together we go further</h3>
       <p>Monocle welcomes new community members, contributors, and anyone interested in helping build a sustainable network ecosystem for peers and the wider Monero community.</p>
-      <div class="socials"><a href="#">S</a><a href="#">M</a><a href="#">G</a><a href="#">X</a><a href="#">T</a><a href="#">W</a></div>
+      <div class="socials"><a href="/support/" aria-label="Support">S</a><a href="https://github.com/monocle-network" aria-label="GitHub">G</a><a href="https://monocle.wiki" aria-label="Wiki">W</a></div>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer>
-  <div class="footer-main">
-    <img src="assets/footer-logo.png" alt="Monocle Network">
-    <div><b>Network</b><a href="#values">Values</a><a href="#difference">Why Monocle</a><a href="#reserves">Reserves</a></div>
-    <div><b>Community</b><a href="#involved">Get involved</a><a href="#involved">Support</a><a href="#involved">Wiki</a></div>
-    <div><b>Transparency</b><a href="#difference">Fees</a><a href="#reserves">Reserves</a><a href="#values">Security</a></div>
-  </div>
-  <div class="footer-bottom"><em>Get involved</em><div class="footer-socials"><span>×</span><span>M</span><span>G</span><span>𝕏</span><span>➤</span><span>◎</span></div></div>
-</footer>
+<div id="site-footer"></div>
 
 </div>
-<script src="script.js"></script>
 </body>
 </html>

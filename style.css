@@ -859,3 +859,258 @@ body.dark .buttons a:first-child {
     padding-bottom: 24px;
   }
 }
+
+
+/* =========================================================
+   INNER PAGES, TOGGLE, MENU, MOTION
+   ========================================================= */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+.header {
+  position: relative;
+}
+
+.header-tools #theme {
+  width: auto;
+  height: 26px;
+  border-radius: 13px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: 600 11px/1 'IBM Plex Sans', sans-serif;
+  color: #151515;
+}
+
+.header-tools #menu {
+  display: none;
+  width: 30px;
+  height: 26px;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 1;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.page {
+  padding: 60px 44px 80px;
+  min-height: 50vh;
+  max-width: 860px;
+  margin: auto;
+}
+
+.page h1 {
+  font: 500 40px/1.15 'IBM Plex Serif', serif;
+  margin: 0 0 14px;
+}
+
+.page h2 {
+  font: 500 22px/1.3 'IBM Plex Serif', serif;
+  margin: 32px 0 6px;
+}
+
+.page .lead {
+  color: var(--gray);
+  font-size: 19px;
+  margin: 0 0 26px;
+}
+
+.page a {
+  color: var(--orange);
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
+
+.page .note {
+  border-left: 3px solid var(--orange);
+  padding: 6px 14px;
+  background: var(--paper);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.page .card {
+  display: block;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 20px;
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--line);
+}
+
+.page .card:hover {
+  text-decoration: none;
+}
+
+.card h3 {
+  font: 500 18px/1.3 'IBM Plex Serif', serif;
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 0 0 10px;
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.card span {
+  color: var(--orange);
+  font-size: 13px;
+}
+
+.footer-main a:hover,
+.footer-bottom a:hover {
+  color: var(--orange);
+}
+
+.license {
+  margin: 0 0 0 auto;
+  font-size: 11px;
+  color: var(--gray);
+}
+
+.license a {
+  text-decoration: underline;
+}
+
+body.dark .header-tools #theme {
+  color: #151515;
+}
+
+body.dark .page .note,
+body.dark .page .card {
+  background: #202020;
+}
+
+body.dark .footer-main > div,
+body.dark .footer-bottom {
+  color: #aaa;
+}
+
+@media (max-width: 900px) {
+  .header-tools #menu {
+    display: block;
+  }
+
+  .header nav {
+    display: none;
+    position: absolute;
+    top: 69px;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px 18px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--orange);
+    font-size: 14px;
+  }
+
+  .header nav.open {
+    display: flex;
+  }
+
+  .header nav a {
+    padding: 11px 0;
+    width: 100%;
+  }
+
+  .header-tools {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 40px 22px 60px;
+  }
+
+  .page h1 {
+    font-size: 30px;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .license {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .header nav a,
+  .buttons a,
+  .reserve-grid article,
+  .feature-grid article,
+  .value img,
+  .page .card,
+  .header-tools #theme {
+    transition: transform .2s ease, box-shadow .2s ease, color .2s ease, background-color .2s ease;
+  }
+
+  .feature-grid article:hover,
+  .reserve-grid article:hover,
+  .page .card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 var(--orange);
+  }
+
+  .buttons a:hover,
+  .header-tools #theme:hover {
+    transform: translateY(-2px);
+  }
+
+  .value:hover img {
+    transform: scale(1.06);
+  }
+
+  .hero-copy,
+  .hero-image {
+    animation: rise .7s ease both;
+  }
+
+  .hero-image {
+    animation-delay: .15s;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity .6s ease, transform .6s ease;
+  }
+
+  .reveal.in {
+    opacity: 1;
+    transform: none;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}

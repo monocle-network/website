@@ -10,7 +10,7 @@ The Monocle Network website ([monoclenetwork.org](https://monoclenetwork.org)) i
 
 ## License
 
-The website is released under the [GNU Affero General Public License v3](https://github.com/monocle-network/website/blob/main/LICENSE.md).
+The website content is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). The previous license text in [LICENSE.md](https://github.com/monocle-network/website/blob/main/LICENSE.md) applied to the earlier temporary page.
 
 ## Contributing
 
